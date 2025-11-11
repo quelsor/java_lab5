@@ -1,0 +1,12 @@
+12月 06, 2024 7:40:41 午後 org.example.Main main
+INFO: Програма запущена.
+12月 06, 2024 7:40:45 午後 org.example.Main main
+INFO: Рядок зашифровано.
+12月 06, 2024 7:40:49 午後 org.example.Main main
+INFO: Рядок записано у файл: file2.txt
+12月 06, 2024 7:40:49 午後 org.example.Main main
+INFO: Рядок дешифровано.
+12月 06, 2024 7:41:27 午後 org.example.Main main
+INFO: Програма запущена.
+12月 06, 2024 7:41:27 午後 org.example.Main main
+SEVERE: Виникла помилка: asdkfja;sldkfj (The system cannot find the file specified)
